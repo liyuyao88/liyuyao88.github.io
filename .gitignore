@@ -1,0 +1,5 @@
+# Keep the standalone 4K file in the local preview only.
+# Pages serves the same audio and video samples as fragmented MP4.
+assets/media/showreel.mp4
+.DS_Store
+Thumbs.db

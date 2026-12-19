@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#0e0f10">
+  <title>李宇尧 | AI 技术美术 · 作品集</title>
+  <meta name="description" content="李宇尧，北京 AI 技术美术。AIGC 写实场景生成、Houdini 程序化工具与 Blender 到 UE5 的制作流程。观看 4K 作品集、项目分解与工作经历。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="李宇尧 · AI Technical Artist">
+  <meta property="og:description" content="AI 场景生成与程序化工具开发作品集 | 4K Showreel">
+  <meta property="og:image" content="https://liyuyao88.github.io/assets/cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="assets/vendor/hls-1.7.5.light.min.js"></script>
+  <script defer src="portfolio.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="icon-set" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4.2Q6 2.4 7.6 3.4L20 11Q21.5 12 20 13L7.6 20.6Q6 21.6 6 19.8Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s8-8 8-13a8 8 0 1 0-16 0c0 5 8 13 8 13Z"/><circle cx="12" cy="9" r="2.6"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M4 16H3V3h12v1"/></symbol>
+    <symbol id="i-wechat" viewBox="0 0 24 24">
+      <path d="M8 15.6 6.8 15 3 16.2l1.2-3.3A5.7 5.7 0 0 1 2 8.7C2 5 5.4 2.5 9.4 2.5c3.6 0 6.5 2.1 7.2 5"/>
+      <path d="M22 14.5c0 1.6-.8 3-2.2 4l.9 2.7-3.1-1.1c-.8.2-1.5.3-2.3.3-3.7 0-6.7-2.6-6.7-5.9s3-5.8 6.7-5.8S22 11.3 22 14.5Z"/>
+      <g fill="currentColor" stroke="none"><circle cx="6.8" cy="7.3" r="1"/><circle cx="11.6" cy="7.3" r="1"/><circle cx="13.1" cy="13.4" r=".95"/><circle cx="17.5" cy="13.4" r=".95"/></g>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="15" rx="2"/><path d="m6 6 2-3h8l2 3"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+  </svg>
+
+  <a class="skip" href="#work" data-en="Skip to projects">跳到作品</a>
+  <header class="masthead" id="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="李宇尧 · 首页" data-label-en="Li Yuyao · Home">
+        <img src="assets/mark.svg" width="43" height="35" alt="">
+        <span>LI YUYAO</span>
+      </a>
+      <nav id="main-nav" aria-label="主导航" data-label-en="Main navigation">
+        <a href="#home" aria-current="location" data-en="Home">首页</a>
+        <a href="#work" data-en="Work">作品</a>
+        <a href="#about" data-en="About">关于我</a>
+        <a href="#experience" data-en="Experience">工作经历</a>
+        <a class="mobile-contact" href="#contact" data-en="Contact">联系我</a>
+      </nav>
+      <div class="bar-actions">
+        <button id="language" type="button" aria-label="View in English" data-label-en="切换到中文">
+          <svg class="ico"><use href="#i-globe"/></svg><span data-en="中文">EN</span>
+        </button>
+        <a class="nav-contact" href="#contact"><span data-en="Contact">联系我</span><svg class="ico"><use href="#i-open"/></svg></a>
+        <button class="menu-toggle round" id="menu" aria-label="导航菜单" data-label-en="Menu" aria-controls="main-nav" aria-expanded="false" type="button"><svg class="ico"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="my-name">
+      <div class="scene" id="scene" aria-hidden="true">
+        <picture class="scene-image showing">
+          <source media="(max-width: 700px)" srcset="assets/stills/rose-mobile.webp">
+          <source media="(max-width: 1920px) and (max-resolution: 1.25dppx)" srcset="assets/cover.jpg">
+          <img src="assets/stills/rose.webp" width="4096" height="2048" fetchpriority="high" alt="">
+        </picture>
+      </div>
+      <div class="wrap hero-body">
+        <div class="intro">
+          <div class="kicker"><b></b>AI TECHNICAL ARTIST</div>
+          <h1 id="my-name"><span data-en="Li Yuyao">李宇尧</span><span class="role" data-en="AI &amp; PCG">AI 技术美术</span></h1>
+          <p class="bio" lang="zh-CN"><span>开发 AIGC 工具，<em>把美术需求写成</em> <em>AI 能执行的规则。</em></span>
+          <span><em>用 Codex 驱动 Blender</em> <em>批量搭建写实场景，</em><em>并导入 UE5。</em></span></p>
+          <p class="bio" lang="en">I build tools that turn art direction into rules AI can follow. I use Codex to generate realistic environments in Blender at scale and bring them into Unreal Engine 5.</p>
+          <div class="hero-actions">
+            <button class="btn primary" type="button" data-reel="0"><svg class="ico"><use href="#i-play"/></svg><span data-en="Play reel">播放作品集</span><span class="runtime">03:10</span></button>
+            <a class="btn secondary resume" href="assets/li-yuyao-resume.pdf" download="李宇尧_AI技术美术_简历.pdf">
+              <svg class="ico"><use href="#i-download"/></svg><span data-en="Résumé (中文)">下载简历</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap hero-foot">
+        <a href="#work" class="scroll-link"><span class="scroll-line"></span><span data-en="Explore">浏览作品</span><svg class="ico down"><use href="#i-arrow"/></svg></a>
+        <div class="filmstrip" role="group" aria-label="封面作品切换" data-label-en="Cover scenes">
+          <div class="frame-label" aria-live="polite" aria-atomic="true">
+            <span class="slide-num"><span id="frame-no">01</span> <span class="rule"></span> 04</span>
+            <span id="frame-caption">晨曦中的西敏寺</span>
+          </div>
+          <div id="slides"></div>
+          <button type="button" class="round" id="next-scene" aria-label="下一张封面" data-label-en="Next scene"><svg class="ico"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section wrap" aria-labelledby="work-title">
+      <div class="section-head">
+        <div class="titles">
+          <div class="kicker"><b></b>WORK</div>
+          <h2 id="work-title" data-en="Work">作品</h2>
+        </div>
+        <div class="filters" role="group" aria-label="筛选作品" data-label-en="Filter work">
+          <button type="button" data-filter="all" aria-pressed="true" data-en="All">全部</button>
+          <button type="button" data-filter="ai" aria-pressed="false" data-en="AI environments">AI 场景生成</button>
+          <button type="button" data-filter="pcg" aria-pressed="false" data-en="Procedural tools">程序化工具</button>
+        </div>
+      </div>
+      <div id="projects" class="projects"></div>
+      <noscript><p>请启用 JavaScript 播放 4K 作品集与浏览项目分解，也可以直接<a href="assets/li-yuyao-resume.pdf">查看简历</a>。</p></noscript>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <div class="kicker"><b></b>ABOUT ME</div>
+          <h2 id="about-title" data-en="About me">关于我</h2>
+          <div class="place"><svg class="ico"><use href="#i-pin"/></svg><span data-en="Beijing, China">中国 · 北京</span></div>
+        </div>
+        <div class="profile">
+          <h3 data-en="I build tools that give artists control over generated scenes.">把美术需求写成规则，让生成的场景可控。</h3>
+          <p data-en="As a film FX artist at Light Chaser Animation, I built nearly 100 Houdini digital assets by hand. I bring that procedural experience to AI scene generation by defining which details must stay consistent and which can vary.">在追光动画做电影特效时，我靠“传统手搓”搭建了近百个 Houdini 数字资产（HDA）。现在做 AI 场景生成，我会先明确建筑尺度、构件组合等约束，再决定哪些细节可以变化。</p>
+          <p data-en="At Inspool, I turn scene rules into reusable Codex skills and build tools for the AI agent workflow, from generating 3D assets and processing materials to converting Blender scenes for UE5.">在 Inspool，我把场景规则写成可复用的 Agent Skills，并为 AI Agent 工作流开发配套工具，处理三维资产生成、材质制作和 Blender 到 UE5 的场景转换。</p>
+          <dl class="skills">
+            <div><dt data-en="AI tools">AI 工具链</dt><dd>Codex CLI <i></i> Agent Skills <i></i> OpenAI API <i></i> ComfyUI <i></i> Stable Diffusion</dd></div>
+            <div><dt data-en="Procedural">程序化生成</dt><dd>Houdini <i></i> HDA <i></i> VEX <i></i> PDG <i></i> UE5 PCG</dd></div>
+            <div><dt data-en="Development">工具开发</dt><dd>Python <i></i> C++ <i></i> C# <i></i> PyQt <i></i> Houdini HDK</dd></div>
+            <div><dt data-en="Production">三维制作</dt><dd>Blender <i></i> UE5 <i></i> Unity <i></i> USD <i></i> Deadline <i></i> HQueue</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section wrap about-grid" aria-labelledby="exp-title">
+      <div>
+        <div class="kicker"><b></b>EXPERIENCE</div>
+        <h2 id="exp-title" data-en="Experience">工作经历</h2>
+        <a class="text-link resume" href="assets/li-yuyao-resume.pdf" target="_blank" rel="noopener"><span data-en="View résumé in Chinese">查看完整简历</span><svg class="ico"><use href="#i-open"/></svg></a>
+      </div>
+      <div class="history" id="history"></div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="kicker"><b></b>CONTACT</div>
+      <h2 data-en="Get in touch">联系我</h2>
+      <div class="contact-methods">
+        <div class="contact-row">
+          <a class="mail" id="mail" href="mailto:liyuyao88@hotmail.com">liyuyao88@hotmail.com<svg class="ico" aria-hidden="true"><use href="#i-open"/></svg></a>
+          <button type="button" id="copy" class="round" data-copy="mail" aria-label="复制邮箱" data-label-en="Copy email"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg></button>
+        </div>
+        <div class="contact-row">
+          <div class="wechat">
+            <span class="wechat-label"><svg class="ico" aria-hidden="true"><use href="#i-wechat"/></svg><span data-en="WeChat">微信</span></span>
+            <span id="wechat" dir="ltr">15874030388</span>
+          </div>
+          <button type="button" class="round" data-copy="wechat" aria-label="复制微信号" data-label-en="Copy WeChat number"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg></button>
+        </div>
+        <span id="copy-result" role="status"></span>
+      </div>
+      <div class="copyright">
+        <span>© 2026 LI YUYAO</span>
+        <a href="https://github.com/liyuyao88" target="_blank" rel="noopener noreferrer">GitHub <svg class="ico"><use href="#i-open"/></svg></a>
+        <a href="#home"><span data-en="Back to top">回到顶部</span><svg class="ico up"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="dialog-head">
+      <div class="modal-title"><span class="micro" id="viewer-meta"></span><h2 id="viewer-title"></h2></div>
+      <button class="round close" type="button" aria-label="关闭" data-label-en="Close"><svg class="ico"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="player-panel" hidden>
+      <video id="video" controls playsinline preload="none" aria-label="李宇尧 4K 作品集" data-label-en="Li Yuyao 4K showreel"></video>
+      <div id="play-error" hidden><span data-en="The video could not load. ">视频未能加载，</span><button id="retry-video" type="button" data-en="Try again">重试</button></div>
+      <div id="chapters" class="chapters" role="group" aria-label="作品章节" data-label-en="Reel chapters"></div>
+    </div>
+    <div class="project-panel" hidden>
+      <div class="artboard">
+        <button class="view-image" type="button" aria-label="放大图片" data-label-en="Enlarge image"><img id="feature" alt=""><span><svg class="ico"><use href="#i-expand"/></svg></span></button>
+        <button type="button" class="round previous" aria-label="上一张" data-label-en="Previous image"><svg class="ico back"><use href="#i-chevron"/></svg></button>
+        <button type="button" class="round following" aria-label="下一张" data-label-en="Next image"><svg class="ico"><use href="#i-chevron"/></svg></button>
+      </div>
+      <div class="image-footer">
+        <span id="image-caption" aria-live="polite"></span>
+        <div class="ticks" role="group" aria-label="项目图片" data-label-en="Project images"></div>
+      </div>
+      <div class="project-info">
+        <p id="project-body"></p>
+        <button type="button" class="btn primary chapter-play"><svg class="ico"><use href="#i-play"/></svg><span data-en="Play from">从这里播放</span><span class="runtime"></span></button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="lightbox" aria-label="查看大图" data-label-en="Large image">
+    <div class="light-tools">
+      <div class="light-meta"><span id="large-title"></span><span id="image-size"></span></div>
+      <button id="zoom-toggle" type="button" aria-pressed="false">原始尺寸</button>
+      <button class="round close" type="button" aria-label="关闭大图" data-label-en="Close large image"><svg class="ico"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="large-stage"><img id="large-image" alt="" draggable="false"></div>
+    <span id="large-status" role="status"></span>
+  </dialog>
+</body>
+</html>
