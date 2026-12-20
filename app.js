@@ -115,13 +115,14 @@ function renderCards() {
     const title = language(project.title)
     const card = el('article','project')
     card.dataset.type = project.type
+    card.dataset.project = project.id
     const frame = el('div','shot')
     const img = el('img')
     img.alt = title
     img.loading = 'lazy'
     img.decoding = 'async'
     img.sizes = '(max-width:700px) 90vw, (max-width:980px) 44vw, 30vw'
-    const width = ({'abbey':4096,'berlin-corner':2160,'yard':2240,'container':1760,'terrain':1600})[project.cover] || 1920
+    const width = ({'abbey':4096,'berlin-corner':2160,'yard':2240,'container-title':1672,'terrain':1600})[project.cover] || 1920
     img.srcset = thumb(project.cover,896) + ' 896w, ' + still(project.cover) + ' ' + width + 'w'
     img.src = thumb(project.cover,896)
     const play = button('project-time', t('播放片段 · ','Play chapter · ') + title + ' ' + time(project),() => playReel(at(project)))

@@ -1,7 +1,7 @@
 // The reel is 30 fps. Store the cut frame so chapter links land on the first frame.
 const film = {
   file: 'assets/media/showreel.mp4',
-  stream: 'assets/media/reel09/index.m3u8',
+  stream: 'assets/media/reel10/index.m3u8',
   runtime: '03:10',
   fps: 30,
   shots: [
@@ -71,7 +71,7 @@ const film = {
       ]
     },
     {
-      id: 'containers', frame: 3271, type: 'pcg',
+      id: 'containers', frame: 3275, type: 'pcg',
       title: ['集装箱叠放生成器', 'Container Generator'],
       category: ['程序化建模', 'Procedural modeling'],
       tool: 'Houdini  /  HDA',
@@ -79,15 +79,16 @@ const film = {
         '把集装箱的叠放、悬挑和支撑关系做成可调参数。先用体块测试布局，再生成楼梯、露台和结构细节。视频中展示了参数变化、节点网络和构件拆分。',
         'A Houdini digital asset controls stacking, overhangs and structural supports. I test each layout with simple volumes before generating stairs, terraces and details. The reel shows parameter changes and the component networks.'
       ],
-      cover: 'container',
+      cover: 'container-title',
       stills: [
+        ['container-title', '集装箱叠放算法 · 参数与生成规则', 'Container stacking · Parameters and rules'],
         ['container', '集装箱组合与结构细节', 'Assembled container structure'],
         ['container-rules', '参数测试 · 叠放与支撑', 'Parameter test · Stacking and supports'],
         ['container-nodes', '构件拆分与 Houdini 节点网络', 'Components and Houdini node network']
       ]
     },
     {
-      id: 'landscape', frame: 4670, type: 'pcg',
+      id: 'landscape', frame: 4646, type: 'pcg',
       title: ['地形与植被工具', 'Terrain & Vegetation'],
       category: ['地形遮罩与路径生成', 'Terrain masks and paths'],
       tool: 'Houdini  /  UE5',
