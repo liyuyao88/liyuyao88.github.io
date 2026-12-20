@@ -1,7 +1,7 @@
 // The reel is 30 fps. Store the cut frame so chapter links land on the first frame.
 const film = {
   file: 'assets/media/showreel.mp4',
-  stream: 'assets/media/reel10/index.m3u8',
+  stream: 'assets/media/reel11/index.m3u8',
   runtime: '03:10',
   fps: 30,
   shots: [
