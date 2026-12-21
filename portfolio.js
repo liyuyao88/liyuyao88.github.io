@@ -1,8 +1,8 @@
 // The reel is 30 fps. Store the cut frame so chapter links land on the first frame.
 const film = {
   file: 'assets/media/showreel.mp4',
-  stream: 'assets/media/reel11/index.m3u8',
-  runtime: '03:10',
+  stream: 'assets/media/reel12/index.m3u8',
+  runtime: '03:04',
   fps: 30,
   shots: [
     {
@@ -88,7 +88,7 @@ const film = {
       ]
     },
     {
-      id: 'landscape', frame: 4646, type: 'pcg',
+      id: 'landscape', frame: 4573, type: 'pcg',
       title: ['地形与植被工具', 'Terrain & Vegetation'],
       category: ['地形遮罩与路径生成', 'Terrain masks and paths'],
       tool: 'Houdini  /  UE5',
